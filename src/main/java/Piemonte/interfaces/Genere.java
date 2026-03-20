@@ -5,6 +5,7 @@ public enum Genere {
     FPS,
     MMO,
     MOBA,
+    SOULSLIKE,
     ACTION,
     ADVENTURE
 }
